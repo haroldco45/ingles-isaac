@@ -1,9 +1,11 @@
 # Inglés con Isaac
 
-App instalable (PWA) para aprender inglés: 8 lecciones con palabras, frases, gramática, habla y conversación.
+App instalable (PWA) para aprender inglés: 20 lecciones en 3 niveles con palabras, frases, gramática, habla y conversación.
+Empieza con 8 abiertas. Cada lección aprendida abre una nueva, da 8 palabras extra y alimenta el reto mezclado.
 No usa IA, cuentas ni claves. El avance se guarda en el celular.
 
-- `lecciones.js`: contenido de las lecciones.
+- `lecciones.js`: las 8 lecciones iniciales.
+- `lecciones-2.js`: lecciones que se van abriendo y palabras extra. Para agregar más, suma una lección al final y sus 8 palabras en `EXTRA`.
 - `app.js` y `estilo.css`: funcionamiento y diseño.
 - `sw.js`: uso sin internet. `netlify.toml`: configuración de Netlify (sin comando de build).
 
