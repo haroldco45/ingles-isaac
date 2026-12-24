@@ -10,3 +10,8 @@ No usa IA, cuentas ni claves. El avance se guarda en el celular.
 - `sw.js`: uso sin internet. `netlify.toml`: configuración de Netlify (sin comando de build).
 
 La vista previa del enlace usa `https://ingles-isaac.netlify.app/og.png`. Si el sitio queda con otro nombre, cambia esa dirección en `index.html`.
+
+## Exigencia
+
+- **Prueba de nivel:** 3 rondas de 8 preguntas. Con 6 aciertos se pasa la ronda y se saltan las lecciones de ese nivel.
+- **Modo Reto (viene activado):** escribir en vez de escoger, dictados, 15 segundos para completar y 85 % para aprobar. En Mi avance se cambia a Normal (70 %).

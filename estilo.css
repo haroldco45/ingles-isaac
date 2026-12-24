@@ -32,3 +32,6 @@ nav{display:flex;gap:4px}nav button{flex:1;border-radius:12px 12px 0 0;padding-i
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .grow{display:grid;grid-template-columns:1fr 1fr;gap:12px}.grow b{display:block;font:400 42px/1 Black,sans-serif}
 .soon{border:2px dashed var(--mute);border-radius:16px;padding:18px;display:grid;gap:6px}.news{animation:up .4s both}
+input{width:100%;font:500 21px Outfit,sans-serif;color:var(--ink);background:var(--bg);border:3px solid var(--blue);border-radius:12px;min-height:58px;padding:10px 14px}
+.hint{font-size:21px;letter-spacing:.09em}.time{height:12px;border-radius:9px;background:var(--soft);overflow:hidden}.time i{display:block;height:100%;background:var(--bad);transform-origin:left;animation:tm linear both}@keyframes tm{to{transform:scaleX(0)}}.tip .go{justify-self:start}
+@media(prefers-reduced-motion:reduce){.time{display:none}}
