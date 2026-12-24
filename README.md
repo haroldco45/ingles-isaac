@@ -15,3 +15,7 @@ La vista previa del enlace usa `https://ingles-isaac.netlify.app/og.png`. Si el 
 
 - **Prueba de nivel:** 3 rondas de 8 preguntas. Con 6 aciertos se pasa la ronda y se saltan las lecciones de ese nivel.
 - **Modo Reto (viene activado):** escribir en vez de escoger, dictados, 15 segundos para completar y 85 % para aprobar. En Mi avance se cambia a Normal (70 %).
+
+## Dibujos
+
+`dibujos.js` tiene los dibujos en SVG, originales de esta app: Babi, la babilla (6 poses), y uno por lección. Si agregas una lección, agrega su dibujo en `DIB` con el mismo id.
